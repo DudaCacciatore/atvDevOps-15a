@@ -1,0 +1,20 @@
+#Nome do workflow 
+name: Olá Mundo
+
+#Defie o evento que vaia acionar o workflow
+on: [push]
+
+#Define os trabalhos (jobs) a serem executados 
+jobs:
+  #Nome do job 
+  dizer-ola:
+    #Define qual tipo de máquina (runner) o job rodar 
+    runs-on: ubuntu-latest 
+    #Define os passos (steps) que compõem este job 
+    steps: 
+    #1º passo: nome descritivo 
+      - name: Imprime uma mensagem no console 
+        #'run' executa um comando de linha no terminal do runner
+        run: echo "Olá, mundo!"
+      - name: Imprime outra mensagem 
+        run: echo "Até a próxima automação"
